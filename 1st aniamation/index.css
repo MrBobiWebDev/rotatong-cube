@@ -1,0 +1,41 @@
+.container {
+
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    perspective-origin: 50%;
+}
+
+.cube {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    margin: 0 auto;
+}
+
+.cube-transform {
+    transform: rotate(0deg);
+}
+
+.cube-transition {
+    transition: background-color 1s 1s ease-in;
+}
+
+.cube-transition:hover {
+    background-color: blueviolet;
+}
+
+.cube-animation {
+    animation: 10s linear infinite spin;
+}
+
+@keyframes spin {
+
+    fron {
+        transform: rotate(0deg);
+    }    
+
+    to {
+        transform: rotate(360deg);
+    }
+}
